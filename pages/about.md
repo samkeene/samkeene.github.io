@@ -4,9 +4,9 @@ title: "About"
 permalink: about.html
 ---
  
-I am a professor at [The Cooper Union](http://www.cooper.edu) and innaugural chair of the new computer science department. Prior to coming to Cooper, I got a Ph.D in electrical engineering studying wireless communications at Boston Univeristy, and I also spent a bunch of time as a software engineering at The Mathworks, Inc.
+I am a professor at [The Cooper Union](http://www.cooper.edu) and inaugural chair of the new computer science department. Prior to coming to Cooper, I got a Ph.D in electrical engineering studying wireless communications at Boston University, and I also spent a bunch of time as a software engineer at The Mathworks, Inc.
 
-I teach all kinds of classes at The Cooper Union, ranging from intro coding to graduate level machine learning. I do research broadly focused around signal processing and machine learning, with applications mostly in healthcare and environmental monitoring, I also do lots of interdisciplinary collaborations with the schools of Architecture and Art, with a focus on teaching students how work collaboratively to make cool stuff. Some classes focus on interactive work using AI and machine learning for creative applications, others are focused on working with non-profits on data visualization and analysis. I also run a secret brewery in one of my labs.
+I teach all kinds of classes at The Cooper Union, ranging from intro coding to graduate level machine learning. I do research broadly focused around signal processing and machine learning, with applications mostly in healthcare and environmental monitoring, I also do lots of interdisciplinary collaborations with the schools of Architecture and Art, with a focus on teaching students how to work collaboratively to make cool stuff. Some classes focus on interactive work using AI and machine learning for creative applications, others are focused on working with non-profits on data visualization and analysis. I also run a secret brewery in one of my labs.
 
 My [Google Scholar profile](https://scholar.google.com/citations?user=xFidvlMAAAAJ&hl=en) 
 
@@ -34,7 +34,7 @@ Method to Impute Missing Features in Metabolomics Data using Rank-Transformation
  
 [An Exploration of Probabilistic Models for Consumer Choices](https://ee.cooper.edu/~keene/assets/Victor_Zhang_Thesis.pdf), Zhihao Zhang
 
-[Improving Flood Maps by Increasing the Temporal Resolution of Satellites Using Hybrid Sensor Fusion - Video Interpolation Networks](https://ee.cooper.edu/~keene/assets/thesis_paper_master.pdf),Yuval Epstain Ofek
+[Improving Flood Maps by Increasing the Temporal Resolution of Satellites Using Hybrid Sensor Fusion - Video Interpolation Networks](https://ee.cooper.edu/~keene/assets/thesis_paper_master.pdf), Yuval Epstain Ofek
 
 [Mississippi Jail Projections: Understanding The Bailable Population](https://ee.cooper.edu/~keene/assets/TheBailProjectThesis_NithilamSubbaian.pdf), Nithilam Subbaian
 

@@ -6,12 +6,12 @@ categories: jekyll update
 permalink: dspAccess2018.html
 ---
 
-Joseph Bentivegna(EE '19), Yonatan Katzelnik(Art '19), Jeremiah Pratt(EE '19) and Zhenia Dementyeva(Arch '20) worked on a dataset provided to us by [SingleStop](http://singlestopusa.org/). SingleStop is an organization dedicated to providing coordinated access to the safety net and connect people with the resources they need to attain higher education, obtain good jobs, and achieve financial self-sufficiency. They do this through a unique, one-stop-shop, where they meet with people indivdually to guide them through the process of applying for aid.
+Joseph Bentivegna(EE '19), Yonatan Katzelnik(Art '19), Jeremiah Pratt(EE '19) and Zhenia Dementyeva(Arch '20) worked on a dataset provided to us by [SingleStop](http://singlestopusa.org/). SingleStop is an organization dedicated to providing coordinated access to the safety net and connect people with the resources they need to attain higher education, obtain good jobs, and achieve financial self-sufficiency. They do this through a unique, one-stop-shop, where they meet with people individually to guide them through the process of applying for aid.
 
 SingleStop provided us with a dataset about the applicants to their program, and our student group investigated several questions:
 
 * Are there certain characteristics that make a particular applicant a better candidate to receive government aid?
-* How long do it take to receive government aid? Does this vary by program?
+* How long does it take to receive government aid? Does this vary by program?
 * Which New York City neighborhoods are most in need of government aid? Are different boroughs in need of different kinds of aid?
 * What kinds of  benefits are most likely to be received together?
 * Is it possible to qualify the amount of time an applicant must wait for their aid?

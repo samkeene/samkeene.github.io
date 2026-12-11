@@ -6,4 +6,4 @@ categories: jekyll update
 header:
   teaser: "/images/eyesofthecity-565x318.jpg"
 ---
-A recent focus of much of my work has been examining the ethical implications of technology, both intended and unintended. This [article](http://cooper.edu/engineering/news/engineering-conscience) on Coooper's website takes a look at a few of my recent projects and courses, as well as some other efforts at Cooper in this area.  
+A recent focus of much of my work has been examining the ethical implications of technology, both intended and unintended. This [article](http://cooper.edu/engineering/news/engineering-conscience) on Cooper's website takes a look at a few of my recent projects and courses, as well as some other efforts at Cooper in this area.  

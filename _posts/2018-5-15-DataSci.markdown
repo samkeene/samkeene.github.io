@@ -8,11 +8,11 @@ header:
 ---
 
 
-In the spring semester of 2018, [Will Shaprio](https://cooper.edu/architecture/people/will-shapiro) and I co-taught a new class, Data Science Projects for Social Good. This course was a unique offering at Cooper, and was taken by juniors, seniors and graduate students from all three schools.
+In the spring semester of 2018, [Will Shapiro](https://cooper.edu/architecture/people/will-shapiro) and I co-taught a new class, Data Science Projects for Social Good. This course was a unique offering at Cooper, and was taken by juniors, seniors and graduate students from all three schools.
 
 Our purpose was to educate Cooper Union students to solve real world, data-oriented problems in education, equality, justice, health, public safety, economic development or other areas.  By partnering with nonprofits, social enterprises or government agencies, students learned to apply data science, machine learning, and software engineering principles to problems that have significant social impact. Through this effort, we hoped to fulfill part of Peter Cooper’s vision, to instill into students a sense of social justice that will translate into action.
 
-We partnered with six non-profits based in the NYC area, and formed seven groups of students. Each group had representation from all three schools. Over the course of the semester, the teams performed an exploratory data analysis, proposed avenues of inquiry, and reported their results in the form of reports, presentations, visualization and interactive exhibits. In-class critiques were held and members of from a wide range of industries such as architecture, business consulting, graphic design and software engineering were invited. 
+We partnered with six non-profits based in the NYC area, and formed seven groups of students. Each group had representation from all three schools. Over the course of the semester, the teams performed an exploratory data analysis, proposed avenues of inquiry, and reported their results in the form of reports, presentations, visualization and interactive exhibits. In-class critiques were held and members from a wide range of industries such as architecture, business consulting, graphic design and software engineering were invited. 
 
 
 The projects spanned topics such as [food insecurity](/dspFoodInsec2018.html), [recidivism](/dspRecid2018.html), [eviction prevention](/dspEvic2018.html), [access to services](/dspAccess2018.html), [hate speech](/dspHate2018.html), and [how charities talk about themselves](/dspCN2018.html).

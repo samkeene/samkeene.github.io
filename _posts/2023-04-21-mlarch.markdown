@@ -7,7 +7,7 @@ header:
   teaser: "/images/mlArch23/genMLFlyer.png"
 ---
 
-Along with my colleague Ben Aranda, we hosted our inaugural Workshop on Generative Art, Architecture & Engineering Collaboration. Leading practitioners in the field of generative art, design and machine learning presented their work and engaged in a discussion led by students. This workshop was an extension a multi-year effort to explore generative algorithms and Machine Learning at Cooper Union through a series of interdisciplinary seminars and studios, where students from the art, architecture and engineering schools work together. 
+Along with my colleague Ben Aranda, we hosted our inaugural Workshop on Generative Art, Architecture & Engineering Collaboration. Leading practitioners in the field of generative art, design and machine learning presented their work and engaged in a discussion led by students. This workshop was an extension of a multi-year effort to explore generative algorithms and Machine Learning at Cooper Union through a series of interdisciplinary seminars and studios, where students from the art, architecture and engineering schools work together. 
 
 Our panelists included:
     
@@ -42,7 +42,7 @@ Team: Sue Zhou, Nicole Joseph, Anne He
 
 ## **Replacement** 
 
-This piece classifies the users age, gender, race, and emotion. It then replaces the users face with a generated version of themselves as the AI sees them. It can be deeply unsettling to see yourself replaced, particularly when the biases of AI are revealed in the process.
+This piece classifies the user's age, gender, race, and emotion. It then replaces the user's face with a generated version of themselves as the AI sees them. It can be deeply unsettling to see yourself replaced, particularly when the biases of AI are revealed in the process.
 
 ![](/images/mlArch23/faceSwap.jpeg)
 ![](/images/mlArch23/faceSwapInAction.jpeg)

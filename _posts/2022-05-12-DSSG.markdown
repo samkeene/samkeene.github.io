@@ -6,7 +6,7 @@ categories: jekyll update
 header:
   teaser: "/images/datasci2022/20220513_154047.jpg"
 ---
-We opended our annual data science for social good exhibition today, in person again after a year off. Once again we partnered with several non profits and performed data visualization and analysis. Have a look below for descriptions of the projects and some pictures of the installation.
+We opened our annual data science for social good exhibition today, in person again after a year off. Once again we partnered with several non profits and performed data visualization and analysis. Have a look below for descriptions of the projects and some pictures of the installation.
 
 [The Bail Project](https://bailproject.org/) is a national nonprofit organization that pays bail for people in need, reuniting families and restoring the presumption of innocence. In collaboration, we are developing a suite of web-scraping tools to collect data from several county jails in Mississippi. We performed a data analysis and visualization on the resulting data. Additionally we’ve installed an interactive exhibit which will highlight the inequities of bail amounts with a focus on race, age and gender.
 

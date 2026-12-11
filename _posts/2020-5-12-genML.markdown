@@ -1,6 +1,6 @@
 ---
 layout: single
-title:  "Generative Machine Learing for Architecture"
+title:  "Generative Machine Learning for Architecture"
 date:   2020-5-12 03:32:51 -0500
 categories: jekyll update
 header:
@@ -24,7 +24,7 @@ For example, Juan Cardona did some striking images imagining new textures in a n
     </div>
 </center>
 
-Other groups created websites, for example, this project explore [urban landscapes](https://urban-scape.org/), and this one [re-imagines Manhattan](https://recreate-manhattan.jiangjing.io/) using machine learning.
+Other groups created websites, for example, this project explores [urban landscapes](https://urban-scape.org/), and this one [re-imagines Manhattan](https://recreate-manhattan.jiangjing.io/) using machine learning.
 
 To see all the work, have a look at the archives at the [Cooper Union Architecture End of Year Show](https://archeoys2020.cooper.edu/?collection=7lVLD&post=7KccJ), and for continuing updates, follow us on [Instagram](https://www.instagram.com/machine_learning_architecture/)
 

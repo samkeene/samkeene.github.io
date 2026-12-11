@@ -7,7 +7,7 @@ permalink: brew.html
 
 ---
 
-Cooper brewing is an interdisciplinary project where I teach a small course to 4-5 students from Art, Architectue and Engineering about the Science and Art of Brewing.
+Cooper brewing is an interdisciplinary project where I teach a small course to 4-5 students from Art, Architecture and Engineering about the Science and Art of Brewing.
 
 Brewing is a really perfect collaboration between science, art and design. To start, there is so much engineering in brewing, from the chemistry involved in mashing and fermenting, and the electrical systems to control all the temperatures and pumps for those processes. There is a great natural collaboration between chemical and electrical engineering there. 
 

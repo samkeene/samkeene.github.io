@@ -5,12 +5,12 @@ date:   2017-4-17 13:32:51 -0500
 categories: jekyll update
 ---
 
-Over the past year, I've had a successful collaboration with some great colleagues at the [Applied Machine Learning Lab](http://amll.pratt.duke.edu/) at Duke university.
+Over the past year, I've had a successful collaboration with some great colleagues at the [Applied Machine Learning Lab](http://amll.pratt.duke.edu/) at Duke University.
 
 We've been investigating finding solar panels from satellite imagery such as
 pictures from Google Earth. In addition to finding the solar panels, we've also been working on methods to estimate their power capacity.
 
-What's the point? As more individual homes add solar panels, the management
+What's the point? As more individual homes add solar panels, the management of
  power grids is becoming increasingly complex for power companies, 
 since the generation of power is no longer entirely under their control.  
 With accurate estimates of the number of clients who have solar panels and the

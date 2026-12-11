@@ -6,4 +6,4 @@ categories: jekyll update
 
 ---
 
-In exciting news, I have been named Inagural Chair of a new [Computer Science](https://cooper.edu/engineering/news/prof-sam-keene-lead-new-computer-science-department) program at The Cooper Union!
+In exciting news, I have been named Inaugural Chair of a new [Computer Science](https://cooper.edu/engineering/news/prof-sam-keene-lead-new-computer-science-department) program at The Cooper Union!
